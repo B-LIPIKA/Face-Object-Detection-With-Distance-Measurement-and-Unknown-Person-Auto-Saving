@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# VSCode settings
+.vscode/
+
+# Dataset and weights
+known_faces/
+yolov8n.pt
+
+# OS files
+.DS_Store
